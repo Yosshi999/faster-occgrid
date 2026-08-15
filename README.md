@@ -1,3 +1,5 @@
+
+
 Source code for ["Plug-and-Play Acceleration of Occupancy Grid-based NeRF Rendering using VDB Grid and Hierarchical Ray Traversal"](https://arxiv.org/abs/2404.10272)
 
 ![poster](./NRI2024_Poster_84x42_q20.jpg)
@@ -15,7 +17,7 @@ Source code for ["Plug-and-Play Acceleration of Occupancy Grid-based NeRF Render
 ```
 ( Edit experiments/vdbgrid/csrc/grid_kernel.cu and comment/uncomment #define ALG_* )
 # pip install -e ./experiments/vdbgrid
-# mkdir {EXPNAME}
+# mkdir {EXP_NAME}
 # bash ./run_experiments.sh {EXP_NAME}
 ```
 
